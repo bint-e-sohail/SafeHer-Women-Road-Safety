@@ -1,0 +1,2 @@
+sos_id,contact_name,contact_number,emergency_type,latitude,longitude,message,created_at,status
+SOS-20261212143346834127,dfghj,45678,Feeling Unsafe,32.1019,74.873,sdfghj,2026-12-12 14:33:46,Demo Alert - Not Sent

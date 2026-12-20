@@ -1,0 +1,19 @@
+
+SAFEHER ROAD NETWORK ANALYSIS
+=============================
+
+Total Nodes: 31974
+Total Directed Edges: 66497
+
+Weakly Connected Components: 13
+
+Largest Connected Component:
+30463 nodes
+
+Largest Component Coverage:
+95.27%
+
+Isolated Nodes: 0
+
+Network Status:
+Ready for initial route testing

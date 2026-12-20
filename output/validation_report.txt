@@ -1,0 +1,87 @@
+SAFEHER DATA VALIDATION REPORT
+========================================
+Generated: 2026-12-09 23:57:41.696771
+
+Total records: 3173
+Total columns: 68
+Duplicate ID records: 2
+
+MISSING VALUE SUMMARY
+               column  missing_count  missing_percent
+              barrier           3172            99.97
+              covered           3172            99.97
+     trail_visibility           3172            99.97
+        source:bridge           3172            99.97
+                 area           3172            99.97
+           fence_type           3172            99.97
+           smoothness           3172            99.97
+                horse           3172            99.97
+                 ford           3172            99.97
+          flood_prone           3172            99.97
+                  ref           3171            99.94
+              bicycle           3171            99.94
+           roundabout           3171            99.94
+             informal           3171            99.94
+              name:ar           3171            99.94
+              name:fr           3171            99.94
+               indoor           3170            99.91
+               tunnel           3170            99.91
+                width           3170            99.91
+                level           3170            99.91
+             wikidata           3166            99.78
+            tracktype           3166            99.78
+            wikipedia           3166            99.78
+         opening_date           3165            99.75
+           check_date           3165            99.75
+             name:pnb           3165            99.75
+         construction           3165            99.75
+              name:pa           3163            99.68
+              name:ur           3162            99.65
+             junction           3162            99.65
+              name:en           3161            99.62
+              name:hi           3159            99.56
+        motor_vehicle           3158            99.53
+           embankment           3155            99.43
+              service           3154            99.40
+               bridge           3146            99.15
+                lanes           3144            99.09
+                layer           3143            99.05
+               access           3137            98.87
+            is_oneway           3090            97.38
+               oneway           3090            97.38
+                 name           3057            96.34
+      speed_limit_kmh           3057            96.34
+             maxspeed           3057            96.34
+              surface           2973            93.70
+             is_paved           2973            93.70
+               source           2917            91.93
+                   id              0             0.00
+                  @id              0             0.00
+              highway              0             0.00
+          source_file              0             0.00
+       road_length_km              0             0.00
+            longitude              0             0.00
+             latitude              0             0.00
+             district              0             0.00
+            road_type              0             0.00
+         surface_type              0             0.00
+         geometry_wkt              0             0.00
+        road_category              0             0.00
+    nearby_roads_500m              0             0.00
+     nearby_roads_1km              0             0.00
+endpoint_connectivity              0             0.00
+        has_road_name              0             0.00
+      has_speed_limit              0             0.00
+     has_surface_data              0             0.00
+         has_geometry              0             0.00
+
+SAFETY FEATURE AVAILABILITY
+              feature  available_records        status
+             lighting                  0 Not available
+distance_to_police_km                  0 Not available
+        houses_nearby                  0 Not available
+                 cctv                  0 Not available
+           shops_open                  0 Not available
+    previous_incident                  0 Not available
+       mobile_network                  0 Not available
+             is_night                  0 Not available

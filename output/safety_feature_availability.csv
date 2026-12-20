@@ -1,0 +1,9 @@
+feature,available_records,status
+lighting,0,Not available
+distance_to_police_km,0,Not available
+houses_nearby,0,Not available
+cctv,0,Not available
+shops_open,0,Not available
+previous_incident,0,Not available
+mobile_network,0,Not available
+is_night,0,Not available
